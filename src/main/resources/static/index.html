@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema Médico</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e9ecef; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .login-card { background: white; padding: 40px 30px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 360px; }
+        h2 { margin-bottom: 20px; color: #333; text-align: center; }
+        label { font-weight: bold; display: block; margin-bottom: 6px; color: #555; }
+        input { width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #007bff; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #0056b3; }
+        p { text-align: center; margin-top: 20px; font-size: 14px; color: #666; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<div class="login-card">
+    <h2>Acesso do Profissional</h2>
+    <form id="formLogin">
+        <label for="username">Usuário / Email:</label>
+        <input type="text" id="username" required placeholder="Digite seu usuário">
+
+        <label for="password">Senha:</label>
+        <input type="password" id="password" required placeholder="Digite sua senha">
+
+        <button type="submit">Entrar no Sistema</button>
+    </form>
+    <p>Não tem cadastro profissional? <a href="cadastro.html">Cadastre-se aqui</a></p>
+</div>
+<script src="js/Login.js"></script>
+</body>
+</html>

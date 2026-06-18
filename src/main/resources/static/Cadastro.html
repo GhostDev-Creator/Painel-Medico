@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Profissional</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e9ecef; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 360px; }
+        h2 { text-align: center; color: #333; margin-bottom: 20px; }
+        label { font-weight: bold; display: block; margin-bottom: 5px; color: #555; }
+        input { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; font-weight: bold; border-radius: 4px; cursor: pointer; border: none; font-size: 15px; }
+        .btn-register { background-color: #28a745; color: white; margin-bottom: 10px; }
+        .btn-register:hover { background-color: #218838; }
+        .btn-back { background-color: #6c757d; color: white; }
+        .btn-back:hover { background-color: #5a6268; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Nova Conta Profissional</h2>
+    <form id="formCadastro">
+        <label for="username">Identificador / Email:</label>
+        <input type="text" id="username" required placeholder="Ex: medico123">
+
+        <label for="password">Senha de Acesso:</label>
+        <input type="password" id="password" required placeholder="Crie uma senha">
+
+        <label for="confirmPassword">Confirmar Senha:</label>
+        <input type="password" id="confirmPassword" required placeholder="Repita a senha">
+
+        <button type="submit" class="btn-register">Criar Cadastro</button>
+        <button type="button" id="btnVoltar" class="btn-back">Voltar ao Login</button>
+    </form>
+</div>
+<script src="js/Cadastro.js"></script>
+</body>
+</html>
